@@ -1,0 +1,13 @@
+name: astrbot_plugin_google_free_adapters
+display_name: "谷歌白嫖语音"
+desc: 为 AstrBot 补充原生缺失的 Google Gemini 免费语音转文字 (gemini_stt, 默认 gemini-3.5-transcribe) 与重排序 (gemini_rerank, 默认 gemini-3.5-flash-lite) 供应商适配器。
+version: "1.0.0"
+author: "zjj1280637679-ship-it"
+repo: "https://github.com/zjj1280637679-ship-it/astrbot_plugin_google_free_adapters"
+astrbot_version: ">=4.29.4"
+tags:
+  - gemini
+  - google
+  - stt
+  - rerank
+  - provider

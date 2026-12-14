@@ -1,0 +1,22 @@
+{
+  "default_stt_model": {
+    "description": "【语音】默认免费 STT 转写模型",
+    "hint": "Google Gemini 免费音频转文字模型，默认 gemini-3.5-transcribe。",
+    "obvious_hint": true,
+    "type": "string",
+    "default": "gemini-3.5-transcribe"
+  },
+  "default_rerank_model": {
+    "description": "【重排】默认免费 Rerank 模型",
+    "hint": "知识库与上下文召回重排序模型，默认 gemini-3.5-flash-lite。",
+    "obvious_hint": true,
+    "type": "string",
+    "default": "gemini-3.5-flash-lite"
+  },
+  "default_api_base": {
+    "description": "【连接】Google Gemini API 基址",
+    "hint": "默认官方接口 https://generativelanguage.googleapis.com，使用反代时可改。",
+    "type": "string",
+    "default": "https://generativelanguage.googleapis.com"
+  }
+}
